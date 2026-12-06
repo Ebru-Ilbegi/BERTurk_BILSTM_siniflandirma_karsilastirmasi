@@ -56,7 +56,7 @@ def modelleri_yukle():
 with st.spinner("Modeller ve kelime dağarcıkları yükleniyor, lütfen bekleyin..."):
     bilstm_model, bilstm_tokenizer, max_len, bert_tokenizer, bert_model = modelleri_yukle()
 
-# --- ARAYÜZ BAŞLIĞI ---
+# ARAYÜZ BAŞLIĞI 
 st.title("BiLSTM ve BERTurk Performans Karşılaştırılması")
 st.markdown("Müşteri destek metnini aşağıya girin; her iki modelin aciliyet sınıfı tahminlerini, olasılık dağılımlarını ve yanıt sürelerini yan yana karşılaştırın.")
 
