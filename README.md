@@ -203,7 +203,9 @@ Bu çalışma kapsamında:
 - Eğitilen modeller kullanılarak interaktif bir web arayüzü geliştirildi.
 
 ## Web Arayüzü
+## Web Uygulaması
 
+![Streamlit Web Uygulaması](web_arayuzu.png)
 ## Lisans
 
 Bu proje MIT Lisansı kapsamında paylaşılmıştır. Ayrıntılar için [LICENSE](LICENSE) dosyasını inceleyebilirsiniz.
